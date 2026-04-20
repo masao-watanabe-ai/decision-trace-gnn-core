@@ -1,0 +1,39 @@
+{
+  "trace_id": "trace-001",
+  "domain": "call_center",
+  "events": [
+    {
+      "event_id": "e1",
+      "sequence_no": 1,
+      "type": "event",
+      "timestamp": "2026-04-20T09:00:00Z",
+      "actor": "system",
+      "payload": {
+        "source": "call_center",
+        "content": "Customer complaint received"
+      }
+    },
+    {
+      "event_id": "e2",
+      "sequence_no": 2,
+      "type": "signal",
+      "timestamp": "2026-04-20T09:00:02Z",
+      "actor": "llm-v1",
+      "payload": {
+        "classification": "high_priority",
+        "confidence": 0.91
+      }
+    },
+    {
+      "event_id": "e3",
+      "sequence_no": 3,
+      "type": "decision",
+      "timestamp": "2026-04-20T09:00:03Z",
+      "actor": "decision-engine",
+      "payload": {
+        "decision_type": "escalate",
+        "priority": "high"
+      }
+    }
+  ]
+}

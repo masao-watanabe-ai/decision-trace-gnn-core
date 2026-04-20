@@ -1,0 +1,58 @@
+[
+  {
+    "trace_id": "train-001",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event", "timestamp": "2026-01-01T09:00:00Z", "payload": {"content": "signal A"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-01T09:00:01Z", "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "train-002",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event", "timestamp": "2026-01-02T09:00:00Z", "payload": {"content": "signal B"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-02T09:00:02Z", "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "train-003",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "signal", "timestamp": "2026-01-03T09:00:00Z", "payload": {"confidence": 0.9}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-03T09:00:01Z", "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "train-004",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "signal", "timestamp": "2026-01-04T09:00:00Z", "payload": {"confidence": 0.2}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-04T09:00:03Z", "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "train-005",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event", "timestamp": "2026-01-05T09:00:00Z", "payload": {"priority_score": 1.0}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-05T09:00:01Z", "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "train-006",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event", "timestamp": "2026-01-06T09:00:00Z", "payload": {"priority_score": 0.1}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-06T09:00:02Z", "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "train-007",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "signal", "timestamp": "2026-01-07T09:00:00Z", "payload": {"risk_score": 0.8}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-07T09:00:01Z", "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "train-008",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "signal", "timestamp": "2026-01-08T09:00:00Z", "payload": {"risk_score": 0.3}},
+      {"event_id": "e2", "sequence_no": 2, "type": "decision", "timestamp": "2026-01-08T09:00:03Z", "payload": {"decision_type": "reject"}}
+    ]
+  }
+]

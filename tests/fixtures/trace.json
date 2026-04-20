@@ -1,0 +1,19 @@
+{
+  "trace_id": "fixture-001",
+  "events": [
+    {
+      "event_id": "f1",
+      "sequence_no": 1,
+      "type": "event",
+      "timestamp": "2026-04-20T09:00:00Z",
+      "payload": {"content": "Example"}
+    },
+    {
+      "event_id": "f2",
+      "sequence_no": 2,
+      "type": "decision",
+      "timestamp": "2026-04-20T09:00:01Z",
+      "payload": {"decision_type": "approve"}
+    }
+  ]
+}

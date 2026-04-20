@@ -1,0 +1,110 @@
+[
+  {
+    "trace_id": "ex-001",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-01T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Customer complaint received"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-01T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.92, "classification": "high_priority"}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-01T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "escalate"}}
+    ]
+  },
+  {
+    "trace_id": "ex-002",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-02T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Billing question"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-02T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.78}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-02T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "ex-003",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-03T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Refund request - insufficient evidence"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-03T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.31, "risk_score": 0.7}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-03T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "ex-004",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-04T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Service outage reported"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-04T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.95, "priority_score": 1.0}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-04T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "escalate"}}
+    ]
+  },
+  {
+    "trace_id": "ex-005",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-05T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Standard refund request"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-05T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.82}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-05T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "ex-006",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-06T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Duplicate claim"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-06T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.21, "risk_score": 0.85}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-06T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "ex-007",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-07T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Safety incident reported"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-07T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.97, "priority_score": 1.0, "risk_score": 0.95}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-07T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "escalate"}}
+    ]
+  },
+  {
+    "trace_id": "ex-008",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-08T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Subscription upgrade request"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-08T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.74}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-08T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "ex-009",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-09T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Fraudulent transaction suspected"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-09T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.89, "risk_score": 0.94}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-09T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "escalate"}}
+    ]
+  },
+  {
+    "trace_id": "ex-010",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-10T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Account password reset"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-10T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.88}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-10T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "approve"}}
+    ]
+  },
+  {
+    "trace_id": "ex-011",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-11T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Late payment dispute - no documentation"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-11T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.18, "risk_score": 0.72}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-11T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "reject"}}
+    ]
+  },
+  {
+    "trace_id": "ex-012",
+    "domain": "call_center",
+    "events": [
+      {"event_id": "e1", "sequence_no": 1, "type": "event",    "timestamp": "2026-01-12T09:00:00Z", "actor": "system",          "payload": {"source": "call_center", "content": "Product recall inquiry"}},
+      {"event_id": "e2", "sequence_no": 2, "type": "signal",   "timestamp": "2026-01-12T09:00:01Z", "actor": "llm-v1",           "payload": {"confidence": 0.11, "risk_score": 0.91}},
+      {"event_id": "e3", "sequence_no": 3, "type": "decision",  "timestamp": "2026-01-12T09:00:02Z", "actor": "decision-engine",  "payload": {"decision_type": "reject"}}
+    ]
+  }
+]

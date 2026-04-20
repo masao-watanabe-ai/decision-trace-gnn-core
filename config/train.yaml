@@ -1,0 +1,22 @@
+task: next_decision_prediction
+seed: 42
+model:
+  type: graphsage
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.2
+training:
+  learning_rate: 0.001
+  batch_size: 16
+  epochs: 20
+  class_weighting: true
+data:
+  train_path: data/train.jsonl
+  valid_path: data/valid.jsonl
+  test_path: data/test.jsonl
+features:
+  use_text_embedding: true
+  text_encoder: sentence_transformer
+  use_numeric_features: true
+graph:
+  mode: semantic_enriched
