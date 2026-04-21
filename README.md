@@ -470,3 +470,8 @@ pytest tests/ --cov=dtgnn_core --cov-report=term-missing
 ## License
 
 MIT
+
+## Learn More
+
+For more details, please refer to the blog:
+https://deus-ex-machina-ism.com/en/decision-trace-ledger-gnn-decision-learning/
